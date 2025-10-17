@@ -1,0 +1,1 @@
+Jogo do número secreto feito utilizando HTML, CSS e JavaScript. Este projeto faz parte do curso de imersão digital em parceria da Alura com o Santander.
